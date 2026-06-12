@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 日志文件
+*.log
+
+# 学习数据（用户隐私）
+learning_data/
+
+# 配置文件（包含API Key）
+config.py
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# NapCat
+NapCat/
